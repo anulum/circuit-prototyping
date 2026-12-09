@@ -20,6 +20,7 @@ CIRCUIT-PROTOTYPING — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-prototyping)](https://api.reuse.software/info/github.com/anulum/circuit-prototyping)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17591/badge)](https://www.bestpractices.dev/projects/17591)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984753.svg)](https://doi.org/10.5281/zenodo.24984753)
 
 Circuit Prototyping is being built to turn one pinned chip design into FPGA emulation and prototype runs whose evidence can be checked afterwards. That evidence covers the design taken in, every substitution made for the FPGA, the partition across FPGAs, the links between them, the run itself, the debug captures and the host side of a hybrid run.
 
@@ -111,7 +112,7 @@ Read:
 - [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a board, a performed run or a measured figure.
 
 ## Licence
