@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-prototyping"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "0797a8a0255228403e15c6304b91358e401f199f97de5e0b6ceb27a2c8ba8574"
+LOCK_SHA256 = "9ef90dc5542ad9ef60aa6cc385759df0593d6034cd337cd86412f5ca2586aa0b"
 MAX_INPUT_BYTES = 1_048_576
 #: The seven record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
