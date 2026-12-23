@@ -13,6 +13,7 @@ CIRCUIT-PROTOTYPING — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -30,12 +31,14 @@ CIRCUIT-PROTOTYPING — repository foundation
 6. **Physical runs, when a board exists.** Each is bound to one serial-numbered unit, with conditions declared before any trial.
 
 **Built with every surface:**
+
 - strict native quality;
 - documentation;
 - meaningful coverage;
 - the affected benchmarks.
 
 **Each needs its own evidence and approval:**
+
 - cloud FPGA runs;
 - equipment actions;
 - public activation;

@@ -37,6 +37,7 @@ There is no intake, conversion, partition or run command, no registered record f
 ## Boundary
 
 This project owns the planned prototyping records:
+
 - design intake;
 - ASIC-to-FPGA conversion;
 - partition;
@@ -60,12 +61,14 @@ This project owns the planned prototyping records:
 These are read as records, never as code imports.
 
 **Instruments it registers with:**
+
 - Loop Timing Witness, Spike Log, Sim-Real Witness and Bitstream Evidence CI;
 - Evidence Manifest Toolkit, which supplies shared evidence operations.
 
 SC-NeuroCore's existing board flows move here when the split plan reaches them.
 
 **What a prototype is not:**
+
 - **It is not the chip.**
 - **A stand-in is a substitution, never an equivalent.** This covers an FPGA stand-in for a physical entropy source or for a memory PHY.
 - **An encrypted third-party block stays a black box.** Only its vendor's flow processes it, and no open-flow claim is made about it.
@@ -77,6 +80,7 @@ SC-NeuroCore's existing board flows move here when the split plan reaches them.
 ## Current tooling
 
 **The repository controls.** They inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and the inventory;
@@ -85,6 +89,7 @@ SC-NeuroCore's existing board flows move here when the split plan reaches them.
 **The metadata.** It declares architecture-only maturity, and its domain capability and claim inventories are empty.
 
 **How to run them.**
+
 - Use the exact environment in [Contributing](CONTRIBUTING.md).
 - Full CI and preflight belong in CI or in an explicitly admitted pre-push environment.
 - See [Validation](VALIDATION.md) for the scope.
@@ -92,6 +97,7 @@ SC-NeuroCore's existing board flows move here when the split plan reaches them.
 ## Intended evidence
 
 A run record will name, for every phase, whether that phase was virtual, built or physical. It will bind:
+
 - the bitstream evidence;
 - the firmware;
 - the captured streams;
@@ -106,12 +112,14 @@ A run record will name, for every phase, whether that phase was virtual, built o
 ## Documentation and support
 
 Read:
+
 - [Architecture](ARCHITECTURE.md);
 - [support](SUPPORT.md);
 - [security reporting](SECURITY.md);
 - [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a board, a performed run or a measured figure.
 
@@ -145,6 +153,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

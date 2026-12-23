@@ -13,6 +13,7 @@ CIRCUIT-PROTOTYPING — repository foundation
 This checkout's repository foundation is under qualification. Another repository's tests or coverage do not qualify it.
 
 **Not qualified here:**
+
 - intake;
 - conversion;
 - partition;
@@ -25,6 +26,7 @@ This checkout's repository foundation is under qualification. Another repository
 ## Maintained scope
 
 **What is enrolled.** The Python tools and their dedicated tests are enrolled in:
+
 - Ruff and formatting;
 - strict mypy;
 - native NumPy-style documentation;
@@ -53,6 +55,7 @@ This checkout's repository foundation is under qualification. Another repository
 - **Workflows.** A static workflow check is not hosted execution.
 
 **No guarantees of the following** follow from the maintained repository controls:
+
 - prototype fidelity;
 - timing;
 - a physical result;

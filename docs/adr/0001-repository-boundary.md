@@ -13,6 +13,7 @@ CIRCUIT-PROTOTYPING — repository foundation
 ## Context
 
 An FPGA prototype changes the design it runs:
+
 - **Substitution.** Clock gates, memories and physical sources are replaced.
 - **Partition.** The design is cut across devices.
 - **Links.** Multiplexed links between devices add latency.
@@ -44,6 +45,7 @@ A passing prototype run therefore cannot stand for the chip. Its figures cannot 
 **What it cannot qualify:** absent boards, bitstreams or runs.
 
 **What domain support requires:**
+
 - the pinned intake;
 - complete substitution evidence;
 - a pinned, reproducible partition;
@@ -52,5 +54,6 @@ A passing prototype run therefore cannot stand for the chip. Its figures cannot 
 - per-unit physical figures.
 
 **Protected blocks and equipment.**
+
 - Encrypted blocks stay black boxes.
 - Equipment actions and cloud transfers remain decisions of a person in a named role.

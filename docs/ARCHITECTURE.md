@@ -35,6 +35,7 @@ Foundation qualification is in progress.
 ## Proof modes
 
 **What each verdict requires:**
+
 - **"Equivalent"** is stated only after an unbounded proof, by k-induction or PDR.
 - **"Equivalent up to depth k"** is the verdict for a bounded proof, and it names its depth.
 - **"Not equivalent"** keeps its counterexample trace.

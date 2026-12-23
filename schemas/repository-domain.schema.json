@@ -48,16 +48,16 @@
       "additionalProperties": false,
       "properties": {
         "actual_version": {
-          "const": "3.13.16"
+          "const": "3.13.18"
         },
         "design_baseline": {
           "const": "3.13"
         },
         "development_lock_sha256": {
-          "const": "e8a86159b2a57a20d8cb8684a6fc0e85d7ea58e4ffeaef891fa85314a08b2d6f"
+          "const": "ac2181761e48ee9c43032151396725c0ca5a662694e9e4a43495bc263f6f6645"
         },
         "supported_range": {
-          "const": ">=3.13.16,<3.14"
+          "const": ">=3.13.18,<3.14"
         }
       },
       "required": [
