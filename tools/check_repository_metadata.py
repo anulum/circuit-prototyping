@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-PROTOTYPING"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-prototyping"
-LOCK_SHA256 = "49d42cb0ae52c235c582319b8130b920761f82712fb6f25cae71316abfead5b6"
+LOCK_SHA256 = "243e2a0aba7a2c695b6b411ad2b80c5b7e25693c39aa95e24781dca32d9b7282"
 MAX_INPUT_BYTES = 1_048_576
 #: The seven record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
